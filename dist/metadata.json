@@ -1,24 +1,24 @@
 {
   "artifacts": {
     "adguard-sdns.srs": {
-      "bytes": 1777326,
-      "sha256": "12582c831d5615dc9566345082fed6557cc4136af65c7a4fa7730d4b764ca4bb"
+      "bytes": 1779864,
+      "sha256": "569a7b545bfd827349e0ae8dc66eb0d70cf1302b0cbc9996769cecf3cf806f07"
     },
     "adguard-sdns.txt": {
-      "bytes": 4894796,
-      "lines": 201793,
-      "sha256": "e3b601298c81fd1e78e8afd5acaa89e44d552d26642adc2ae4e9ce13bd058be6"
+      "bytes": 4902497,
+      "lines": 202138,
+      "sha256": "e9cd23bc7498ee872770551cb4ea5d7eb48a0881bfe1ce8bdd433ba80a458181"
     }
   },
   "converter": {
     "command": "sing-box rule-set convert --type adguard",
     "sing_box_version": "sing-box version 1.13.11"
   },
-  "generated_at": "2026-12-06T01:44:36+00:00",
+  "generated_at": "2026-12-07T01:54:36+00:00",
   "source": {
     "description": "Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.",
     "homepage": "https://github.com/AdguardTeam/AdguardSDNSFilter",
-    "last_modified": "2026-12-06T00:26:49.609Z",
+    "last_modified": "2026-12-07T00:26:20.949Z",
     "license": "https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE",
     "title": "AdGuard DNS filter",
     "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
